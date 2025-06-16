@@ -9,7 +9,7 @@ order: 1
 In algorithms and data structures, its important to _estimate the total time or cost_ of the _sequence of operations_ performed. However, doing so accurately is challenging:
 
 - Summing **worst-case times** for each operation leads to _overly pessimistic estimates_.
-- Summing **best-case times** for each operation leads to _overly optimistic estimates_.
+- Summing **best-case times** for each operation leads to _overly optimistic estimates_..
 
 The issue with **average-case analysis** is that it requires a _meaningful probability distribution over operation sequences_, which is _hard to define_, and even if defined, may still produce _unrealistic estimates-.
 
